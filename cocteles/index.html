@@ -11,7 +11,7 @@
 *{box-sizing:border-box;}
 html,body{margin:0;padding:0;font-family:'Geist Mono',monospace;color:#f2f2f2;background:#000;font-weight:400;}
 
-.page{width:210mm;height:297mm;padding:11mm 14mm 9mm 14mm;position:relative;display:flex;flex-direction:column;overflow:hidden;background:#000;}
+.page{width:210mm;height:297mm;padding:10mm 14mm 7mm 14mm;position:relative;display:flex;flex-direction:column;overflow:hidden;background:#000;}
 
 .header{text-align:center;margin-bottom:10mm;}
 .brand{font-family:'LaLetraDeDios',cursive;font-weight:700;font-size:24pt;color:#e8503c;letter-spacing:1px;line-height:1;}
@@ -19,16 +19,17 @@ html,body{margin:0;padding:0;font-family:'Geist Mono',monospace;color:#f2f2f2;ba
 
 .content{flex:1;min-height:0;}
 
-h2{font-family:'Agrandir',sans-serif;font-weight:700;font-size:13pt;margin:0 0 2.5mm 0;letter-spacing:0.5px;
+h2{font-family:'Agrandir',sans-serif;font-weight:700;font-size:13pt;margin:0 0 2.1mm 0;letter-spacing:0.5px;
    color:#fff;text-transform:uppercase;display:block;}
 h2 .deco{font-family:'LaLetraDeDios',cursive;color:#e8503c;font-weight:400;font-size:10pt;letter-spacing:0.5px;
    text-transform:none;margin-left:7px;display:inline-block;}
 
 section{break-inside:avoid;margin-bottom:9mm;}
-.item{display:flex;justify-content:space-between;align-items:flex-start;line-height:1.3;margin-bottom:3mm;gap:2.5mm;}
+.item{display:flex;justify-content:space-between;align-items:flex-start;line-height:1.3;margin-bottom:2.2mm;gap:2.5mm;}
 .item .left{flex:1;min-width:0;}
 .item .name{font-weight:400;color:#fff;font-size:10pt;}
 .item .desc{font-weight:400;color:#9a9a9a;font-size:8.2pt;font-style:italic;margin-top:0.3mm;}
+.item .desc-en{font-weight:400;color:#6f6f6f;font-size:7.6pt;font-style:italic;margin-top:0.2mm;}
 .item .price{font-weight:500;white-space:nowrap;color:#fff;font-size:10pt;padding-top:0.3mm;}
 
 .footer{margin-top:auto;padding-top:4mm;text-align:center;font-family:'LaLetraDeDios',cursive;font-weight:400;
@@ -52,6 +53,7 @@ section{break-inside:avoid;margin-bottom:9mm;}
   .item{margin-bottom:14px;gap:14px;line-height:1.4;}
   .item .name{font-size:15px;}
   .item .desc{font-size:13px;margin-top:3px;}
+.item .desc-en{font-size:12px;margin-top:2px;}
   .item .price{font-size:15px;}
   .footer{margin-top:24px;padding-top:18px;font-size:13px;}
   .nav{margin-top:18px;font-size:12px;}
@@ -63,7 +65,7 @@ section{break-inside:avoid;margin-bottom:9mm;}
 <body><div class="page">
 <div class="header"><div class="brand">MESAQUINCE</div><div class="sub">FEM BRASA</div></div>
 <div class="content">
-<section><h2>Cócteles<span class="deco">de autor</span></h2><div class="item"><div class="left"><div class="name">ONLY FANS MARTINI</div><div class="desc">Maracuyá, sirope de jengibre, lima, cava.</div></div><div class="price">12</div></div><div class="item"><div class="left"><div class="name">PICANTE DE LA CASA</div><div class="desc">Sirope de jalapeño ahumado, tequila reposado, clara, angostura.</div></div><div class="price">12</div></div><div class="item"><div class="left"><div class="name">LA MEZCLA</div><div class="desc">Mezcal, sake, cítricos, sirope de jengibre, miel.</div></div><div class="price">14</div></div><div class="item"><div class="left"><div class="name">BCN XV</div><div class="desc">Gin BCN, cítricos, lima.</div></div><div class="price">12</div></div><div class="item"><div class="left"><div class="name">ESPRESSO MARTINI</div><div class="desc">Espresso, licor de café, vodka, Bailey&#x27;s.</div></div><div class="price">12</div></div><div class="item"><div class="left"><div class="name">PALOMITA</div><div class="desc">Tequila reposado, sirope picante, agave, lima, zumo de pomelo.</div></div><div class="price">12</div></div><div class="item"><div class="left"><div class="name">PENICILIN</div><div class="desc">Tequila reposado, lima, jengibre, sirope picante, clara, spray de mezcal.</div></div><div class="price">12</div></div></section><section><h2>Chupitos</h2><div class="item"><div class="left"><div class="name">CHUPITOS</div><div class="desc">Jager, limoncello, grappa, Baileys, hierbas, tequila, vodka.</div></div><div class="price">4</div></div><div class="item"><div class="left"><div class="name">1800 REPOSADO</div></div><div class="price">7</div></div><div class="item"><div class="left"><div class="name">MEZCAL</div></div><div class="price">8</div></div></section><section><h2>Whisky</h2><div class="item"><div class="left"><div class="name">BULLEIT BOURBON</div></div><div class="price">9</div></div><div class="item"><div class="left"><div class="name">JOHNNIE WALKER BLACK LABEL</div></div><div class="price">10</div></div><div class="item"><div class="left"><div class="name">MACALLAN 12 AÑOS</div></div><div class="price">17</div></div></section><section><h2>Y además</h2><div class="item"><div class="left"><div class="name">COMBINADOS</div></div><div class="price">8</div></div><div class="item"><div class="left"><div class="name">CÓCTEL CLÁSICO</div></div><div class="price">10</div></div><div class="item"><div class="left"><div class="name">FERNET BRANCA ARGENTINO</div></div><div class="price">12</div></div></section>
+<section><h2>Cócteles<span class="deco">de autor &middot; signature</span></h2><div class="item"><div class="left"><div class="name">ONLY FANS MARTINI</div><div class="desc">Maracuyá, sirope de jengibre, lima, cava.</div><div class="desc-en">passion fruit, ginger syrup, lime, cava</div></div><div class="price">12</div></div><div class="item"><div class="left"><div class="name">PICANTE DE LA CASA</div><div class="desc">Sirope de jalapeño ahumado, tequila reposado, clara, angostura.</div><div class="desc-en">smoked jalape&ntilde;o syrup, reposado tequila, egg white, angostura</div></div><div class="price">12</div></div><div class="item"><div class="left"><div class="name">LA MEZCLA</div><div class="desc">Mezcal 400 Conejos, sake, cítricos, sirope de jengibre, miel.</div><div class="desc-en">400 Conejos mezcal, sake, citrus, ginger syrup, honey</div></div><div class="price">14</div></div><div class="item"><div class="left"><div class="name">BCN XV</div><div class="desc">Gin BCN, cítricos, lima.</div><div class="desc-en">BCN gin, citrus, lime</div></div><div class="price">12</div></div><div class="item"><div class="left"><div class="name">NUESTRO ESPRESSO MARTINI</div><div class="desc">Con gin Charlie&#x27;s, Bailey&#x27;s, nata y sirope de amaretto.</div><div class="desc-en">our own version &mdash; with Charlie&#x27;s gin, Baileys, cream &amp; amaretto syrup</div></div><div class="price">12</div></div><div class="item"><div class="left"><div class="name">PALOMITA</div><div class="desc">Tequila reposado, sirope picante, agave, lima, zumo de pomelo.</div><div class="desc-en">reposado tequila, spiced syrup, agave, lime, grapefruit</div></div><div class="price">12</div></div><div class="item"><div class="left"><div class="name">PENICILIN</div><div class="desc">Tequila reposado, lima, jengibre, sirope picante, clara, spray de mezcal.</div><div class="desc-en">reposado tequila, lime, ginger, spiced syrup, egg white, mezcal spray</div></div><div class="price">12</div></div></section><section><h2>Chupitos<span class="deco">shots</span></h2><div class="item"><div class="left"><div class="name">CHUPITOS</div><div class="desc">Jager, limoncello, grappa, Baileys, hierbas, tequila, vodka.</div><div class="desc-en">shots &mdash; J&auml;ger, limoncello, grappa, Baileys, herbs, tequila, vodka</div></div><div class="price">4</div></div><div class="item"><div class="left"><div class="name">1800 REPOSADO</div><div class="desc-en">tequila shot</div></div><div class="price">7</div></div><div class="item"><div class="left"><div class="name">MEZCAL</div><div class="desc-en">mezcal shot</div></div><div class="price">8</div></div></section><section><h2>Whisky</h2><div class="item"><div class="left"><div class="name">BULLEIT BOURBON</div></div><div class="price">9</div></div><div class="item"><div class="left"><div class="name">JOHNNIE WALKER BLACK LABEL</div></div><div class="price">10</div></div><div class="item"><div class="left"><div class="name">MACALLAN 12 AÑOS</div><div class="desc-en">12 years</div></div><div class="price">17</div></div></section><section><h2>Y además<span class="deco">also</span></h2><div class="item"><div class="left"><div class="name">COMBINADOS</div><div class="desc-en">mixed drinks</div></div><div class="price">8</div></div><div class="item"><div class="left"><div class="name">CÓCTEL CLÁSICO</div><div class="desc-en">classic cocktail &mdash; ask us</div></div><div class="price">10</div></div><div class="item"><div class="left"><div class="name">FERNET BRANCA ARGENTINO</div><div class="desc-en">argentine Fernet Branca</div></div><div class="price">12</div></div></section>
 </div>
 
 <div class="nav alone"><a href="https://carta.mesaquince.com/">Carta</a><a href="https://carta.mesaquince.com/vinos/">Vinos</a></div>
