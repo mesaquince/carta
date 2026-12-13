@@ -1,6 +1,19 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<script>
+/* Mesaquince · medicion (GA4 Consent Mode v2 — sin cookies por defecto) */
+(function(){var G="G-WTPD6SXFL8";window.dataLayer=window.dataLayer||[];function t(){dataLayer.push(arguments)}window.gtag=window.gtag||t;
+t("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied",functionality_storage:"granted",security_storage:"granted"});
+t("set","ads_data_redaction",true);t("set","url_passthrough",true);
+t("js",new Date());t("config",G,{anonymize_ip:true});
+var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+G;document.head.appendChild(s);
+document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("a");if(!a)return;var h=a.getAttribute("href")||"";
+if(h.indexOf("wa.me")>-1)t("event","whatsapp_clic",{lugar:"carta"});
+else if(h.indexOf("tel:")===0)t("event","telefono_clic",{lugar:"carta"});
+else if(h.indexOf("thefork")>-1)t("event","reservar_clic",{lugar:"carta"});},true);})();
+</script>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sunday Session &mdash; Mesaquince</title>
